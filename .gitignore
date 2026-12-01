@@ -17,3 +17,10 @@ ChromeProfile/tao ho so.txt
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# AccountManager build artifacts & local SQLite database
+AccountManager/node_modules/
+AccountManager/dist/
+AccountManager/src-tauri/target/
+AccountManager/data/
+AccountManager/release/

@@ -1,0 +1,90 @@
+/* Typography & Utility Classes */
+.mono {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  user-select: text;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-medium { font-weight: 500; }
+.font-semibold { font-weight: 600; }
+
+.text-xs { font-size: 12px; }
+.text-sm { font-size: 12.5px; }
+.text-right { text-align: right; }
+
+.text-secondary { color: var(--text-secondary); }
+.text-muted { color: var(--text-muted); }
+.text-success { color: var(--success); }
+.text-danger { color: var(--danger); }
+
+.truncate-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Layout helpers */
+.stack-sm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.stack-md {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.stack-lg {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.row-inline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.row-inline-sm {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.row-inline-xs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.row-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.row-actions-end {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.flex-wrap { flex-wrap: wrap; }
+.flex-1 { flex: 1; }
+.shrink-0 { flex-shrink: 0; }
+
+.mt-1 { margin-top: 4px; }
+.mb-1 { margin-bottom: 4px; }
+
+.w-72 { width: 72px; }
+.w-88 { width: 88px; }
+.w-120 { width: 120px; }
+.min-w-220 { min-width: 220px; }

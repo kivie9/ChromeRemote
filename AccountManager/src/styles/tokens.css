@@ -1,0 +1,132 @@
+:root {
+  color-scheme: light;
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Cascadia Mono", "Consolas", monospace;
+
+  /* Light theme — clean paper / zinc */
+  --bg-app: #f6f7f9;
+  --bg-sidebar: #eff1f5;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f3f5f8;
+  --bg-hover: #eaedf2;
+  --bg-active: #e4ecfb;
+
+  --border: #e3e6ec;
+  --border-strong: #cdd3de;
+
+  --text-primary: #11141c;
+  --text-secondary: #4a5364;
+  --text-muted: #768093;
+
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-soft: #eef4ff;
+  --accent-text: #1d4ed8;
+  --accent-ring: rgba(37, 99, 235, 0.18);
+
+  --success: #15803d;
+  --success-soft: #ecfdf3;
+  --warn: #b45309;
+  --warn-soft: #fffbeb;
+  --danger: #dc2626;
+  --danger-soft: #fef2f2;
+  --cli-soft: rgba(168, 85, 247, 0.14);
+  --api-soft: rgba(14, 165, 233, 0.14);
+
+  --scrollbar-thumb: rgba(15, 23, 42, 0.18);
+  --scrollbar-thumb-hover: rgba(15, 23, 42, 0.32);
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 12px 32px rgba(15, 23, 42, 0.12);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-app: #0c0e12;
+  --bg-sidebar: #11141b;
+  --bg-surface: #161a22;
+  --bg-subtle: #1d222d;
+  --bg-hover: #232a37;
+  --bg-active: rgba(59, 130, 246, 0.16);
+
+  --border: #232936;
+  --border-strong: #323b4d;
+
+  --text-primary: #f1f4f9;
+  --text-secondary: #b4bfd2;
+  --text-muted: #8a96ad;
+
+  --accent: #3b82f6;
+  --accent-hover: #2563eb;
+  --accent-soft: rgba(59, 130, 246, 0.15);
+  --accent-text: #93c5fd;
+  --accent-ring: rgba(59, 130, 246, 0.25);
+
+  --success: #4ade80;
+  --success-soft: rgba(34, 197, 94, 0.14);
+  --warn: #fbbf24;
+  --warn-soft: rgba(245, 158, 11, 0.14);
+  --danger: #f87171;
+  --danger-soft: rgba(239, 68, 68, 0.14);
+  --cli-soft: rgba(192, 132, 252, 0.16);
+  --api-soft: rgba(56, 189, 248, 0.16);
+
+  --scrollbar-thumb: rgba(255, 255, 255, 0.14);
+  --scrollbar-thumb-hover: rgba(255, 255, 255, 0.26);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 16px 40px rgba(0, 0, 0, 0.55);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--text-primary);
+  background: var(--bg-app);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+input,
+textarea,
+select,
+code,
+pre {
+  user-select: text;
+}
+
+/* Custom sleek scrollbars (no ugly white native bars) */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
